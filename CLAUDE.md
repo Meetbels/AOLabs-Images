@@ -9,7 +9,7 @@ charts analytics about the files. Stretch goal: synthetic tennis ball and player
 attached to each image, summarised with pandas.
 
 ## Stack
-- Backend: Python 3.12, FastAPI, boto3, pandas, pytest, moto (fake S3 for tests)
+- Backend: Python 3.15, FastAPI, boto3, pandas, pytest, moto (fake S3 for tests)
 - Frontend: React, TypeScript, Vite, Tailwind CSS, Vega-Lite (charts built from backend data)
 - Infra: Docker, CloudFormation. SPA on S3 + CloudFront. API as a Fargate task.
 - Region: ap-southeast-2
