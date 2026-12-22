@@ -36,6 +36,19 @@ Fill these in as they come to exist.
 - Write tests alongside each backend endpoint.
 - Work in small steps: one branch per milestone, then a PR.
 
+## Learning mode
+This is first and foremost a learning exercise. AI code generation is allowed and used heavily,
+but the author hand-writes key parts that are small enough to learn from.
+- At the start of each milestone, propose which parts the author should write by hand (for
+  example an endpoint, a core function, a test or a component). The author decides.
+- For those parts, do not write the final code. Give a detailed guide instead: the goal, which
+  file it goes in, the concepts and library calls involved (with doc links), step-by-step
+  instructions, the signature or interface to meet, common pitfalls, and how to check it works.
+  Short syntax examples are fine as long as they are not the solution.
+- When the author's code is written, review it and explain any problems with hints. The author
+  makes the changes.
+- Generate everything else as usual: scaffolding, config, boilerplate, infra and docs.
+
 ## Docs workflow
 - `docs/PROCESS.md` is a short distilled log: setup, decisions (one line each), and a dated log.
   Update it at the end of each milestone. Read it to pick up where we left off.
