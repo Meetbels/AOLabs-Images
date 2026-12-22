@@ -47,3 +47,13 @@ Outcome: the brief. Not yet built.
 > yes please
 
 Outcome: CLAUDE.md, PROCESS.md and PROMPTS.md initialised. CLAUDE.md moved to the repo root; committed on branch `chore/init-docs`. Earlier conceptual Q&A (CloudFormation, Fargate, FastAPI, Vega-Lite, S3 vs MongoDB, Docker) not logged.
+
+## 2026-12-22: Learning mode rule
+
+> hi can you confirm you understand whats going on in this repo
+
+> If this is not already recorded in the repo, can you do so
+>
+> This is first and foremost a learning exercise. Whilst AI code generation is definitely allowed and will be used extensively, I, the human, want to manually code key parts that aren't too big to help me learn. For this, please give me a detailed guide so I do the final writing myself.
+
+Outcome: added a "Learning mode" section to CLAUDE.md and a decision line to PROCESS.md.
