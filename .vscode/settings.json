@@ -1,0 +1,9 @@
+{
+  // Use the backend virtual environment, not the MSYS2 Python that is first on PATH.
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+  // Show backend tests in the Testing panel (the beaker icon).
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.cwd": "${workspaceFolder}/backend",
+  "python.testing.pytestArgs": ["tests"]
+}

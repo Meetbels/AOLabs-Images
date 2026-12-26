@@ -1,0 +1,29 @@
+{
+  // Debug configs: pick one in the Run and Debug panel (Ctrl+Shift+D), then press F5.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // Runs the API under the debugger. No --reload here: the reloader runs the app
+      // in a child process, so breakpoints would not be hit.
+      "name": "Backend: API (uvicorn)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["main:app", "--port", "8000"],
+      "cwd": "${workspaceFolder}/backend",
+      "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+      "justMyCode": true
+    },
+    {
+      // Runs all backend tests under the debugger, so breakpoints in tests or app code work.
+      "name": "Backend: tests (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-v"],
+      "cwd": "${workspaceFolder}/backend",
+      "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+      "justMyCode": true
+    }
+  ]
+}
