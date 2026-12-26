@@ -57,3 +57,39 @@ Outcome: CLAUDE.md, PROCESS.md and PROMPTS.md initialised. CLAUDE.md moved to th
 > This is first and foremost a learning exercise. Whilst AI code generation is definitely allowed and will be used extensively, I, the human, want to manually code key parts that aren't too big to help me learn. For this, please give me a detailed guide so I do the final writing myself.
 
 Outcome: added a "Learning mode" section to CLAUDE.md and a decision line to PROCESS.md.
+
+## 2026-12-22: Learning mode PR (follow-up)
+
+> yes
+
+> can you check if gh is installed
+
+> alright do it
+
+Outcome: pushed `chore/learning-mode`, installed and logged in to `gh`, opened and merged PR #2.
+
+## 2026-12-22 to 2026-12-26: Backend skeleton
+
+> yes lets start
+
+[Answered Claude's questions: hand-code "/health endpoint" and "First test"; install Python "I install via winget".]
+
+> when we youse @app.get("health") does that modify the app itself?
+
+> what exactly is a test client vs app
+
+> why do i need uvicorn to see things then if its all local rn and pytest doesnt
+
+> ok done whats next
+
+> whats boto3
+
+> if they are blocking why does async break them, won't they just wait anyways
+
+> wait i must misunderstand what async means, I thought async lets the function wait on other async functions and whilst it waits the cpu does other things?
+
+> ok am i ready to proceed now
+
+> ok next,
+
+Outcome: backend skeleton with hand-written `GET /health` and its passing test; generated config, docs updated, PR opened.
