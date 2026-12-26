@@ -1,0 +1,8 @@
+# Pinned so every machine (and later the Docker image) installs the same versions.
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+
+# Testing: pytest runs the tests; FastAPI's TestClient sends its requests with httpx2.
+# (The older `httpx` package still works but now gives a deprecation warning.)
+pytest==9.2.0
+httpx2==2.18.1

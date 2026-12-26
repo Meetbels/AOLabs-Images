@@ -23,6 +23,8 @@ attached to each image, summarised with pandas.
 
 ## Commands
 Fill these in as they come to exist.
+- Backend setup (once, from `backend/`): `py -3.12 -m venv .venv`, then `.venv\Scripts\Activate.ps1`
+  and `pip install -r requirements.txt`. Use `py -3.12`: the MSYS2 `python` first on PATH lacks wheels.
 - Backend run: `uvicorn main:app --reload` (from `backend/`)
 - Backend test: `pytest` (from `backend/`)
 - Frontend run: `npm run dev` (from `frontend/`)
